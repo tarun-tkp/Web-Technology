@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Registration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="form-card">
+      <h1>Application Form</h1>
+      <p class="subtitle">Fields marked * are required</p>
+
+      <form id="applicationForm" action="submit.php" method="POST" enctype="multipart/form-data" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Jane Doe">
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" placeholder="jane@example.com">
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" name="phone" placeholder="10-digit number">
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="dob">Date of Birth *</label>
+          <input type="date" id="dob" name="dob">
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <span>Gender *</span>
+          <div class="inline">
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+          </div>
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Address *</label>
+          <textarea id="address" name="address" rows="3" placeholder="Street, City, Country"></textarea>
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="course">Course / Program *</label>
+          <select id="course" name="course">
+            <option value="">Select…</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Data Science">Data Science</option>
+            <option value="UI/UX Design">UI/UX Design</option>
+            <option value="Cyber Security">Cyber Security</option>
+          </select>
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="photo">Upload Photo (optional)</label>
+          <input type="file" id="photo" name="photo" accept="image/*">
+          <small class="hint">JPEG/PNG up to 2 MB</small>
+          <small class="error"></small>
+        </div>
+
+        <button type="submit" class="btn-primary">Submit Application</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-3gJwYp4xjv2Qv5GkP7FpC18JNpD33rD+14O6gttxyP4=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
